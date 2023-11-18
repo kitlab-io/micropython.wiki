@@ -1,1 +1,222 @@
-Welcome to the JEM micropython library wiki!
+# Welcome to the Kitlab.io JEM micropython wiki!
+
+## What is JEM?
+- Pocket STEM IoT device that runs MicroPython
+- Allows students and STEM enthusiasts to create their own STEM toys or experiments
+- Users can create there own "kits" and user interface that runs on our KitLab mobile app or web app
+- Users can share their kits with others to edit or use
+- Teachers can get their students up and running in less than 60 seconds with only a phone
+- Cables and Computers are optional!
+
+## Quickstart - Mobile App
+- Example of using the default demo kit that comes with JEM
+- Install the KitLab.io mobile app (iOS only for now)
+- Turn on your JEM by sliding the power switch (blue light should turn ON)
+   + if no blue light then plug in the charger cable
+- Click 'BLE CONNECT' and wait about 10 seconds for the App to Sync with JEM
+- Go to the 'RC' Tab (lower right) and you should see a kit interface with buttons and sliders
+- Play with the JEM using the demo kit interface
+- That's it! Easy right?
+
+
+## Quickstart - Web App
+- Web App: https://jem.kitlab.io/ 
+- Click 'BLE CONNECT' if not connected to charger
+   + (Optional) Use 'SERIAL CONNECT' if JEM is connected to your computer via micro usb
+   + Wait for App to sync with JEM (may take 10 seconds or so)
+- Go to the 'RC' Tab (lower right) and you should see a kit interface with buttons and sliders
+- Play with the JEM using the demo kit interface
+
+## More Examples
+### Connect and use REPL
+- REPL is the terminal like interface to MicroPython running on JEM
+- You can control JEM directly from the REPL
+- Connect to JEM with the Mobile or Web App 
+- Navigate to the 'REPL' tab below
+- talk to JEM
+```sh
+>> print("hello world")
+>> from jem_help import jem_help
+>> jem_help() # this will print out a list of examples for all jem modules
+>> jem_help("jemled") # print out help for jem led module
+>> 
+>> # play with led
+>> from jem import jemled
+>> led = jemled.JemLed()
+>> led.set_color((100,0,0)) # led should turn red
+>> led.off()
+```
+
+### Connect and Edit the example simple kit
+- Besides the default 'demo' kit, JEM comes with a very bare bones 'simple' kit
+```text
+# this is what your jem should have in it's kits directory
+/kits
+   demo/
+   simple/
+      __init__.py
+      simple.py
+      simple.vue
+   config.kit
+```
+- The simple kit is just a demo showing how to use the LED and Range sensor on JEM
+- But it's also an example of how you can make a kit without any extra hardware (just JEM!)
+- If you are using a new JEM you should be able to connect via the Mobile or Web app and navigate to the 'RC' tab
+- The 'RC' tab should show a simple UI with some buttons to control the LED
+
+#### If Demo UI not showing up
+- To let the JEM mobile or web app know you want to load the 'simple' kit UI just edit the file in kits/config.kit
+   + Make sure config.kit looks like this
+```
+  {
+    "kit": {
+      "name": "simple"
+    }
+  }
+```
+- Feel free to edit the **simple.py** or **simple.vue** files to add new functionality to your JEM simple kit
+
+## Creating your own Kit
+- KitLab.io allows JEM users to create their own Kits or build / buy Kits built by others.
+- Creating your own Kit with just JEM is easy.
+- The Steps below highlight how to make a Kit just using JEM alone.
+- You can create your own hardware or electronics and connect them to JEM and make that a Kit as well.
+- Examples of Kits include a quadcopter / drone, remote Control car, neopixel LED panel, BLE motion controller ...etc
+
+### Create custom Kit Steps
+NOTE: This assumes you are using the KitLab.io Web App to edit files on JEM (you can use the Mobile App as well)
+1. Add a folder with your Kit name in your JEM **kits** directory, for example **'mykit'**
+   + Add the following files 'mykit.py', 'mykit.vue' and '\_\_init\_\_.py' to your new **'mykit'** directory
+2. Your kits directory should now look like this
+   + NOTE: the python and vue files must have the same file name
+   + NOTE: **'\_\_init\_\_.py'** should be empty for this test but it must be included
+```text
+/kits
+   demo/
+   simple/
+   mykit/
+      __init__.py
+      mykit.py
+      mykit.vue
+   config.kit
+```
+3. Update the **/kits/config.kit** file with your kit "name"
+```
+  {
+    "kit": {
+      "name": "mykit"
+    }
+  }
+```
+4. Add some code to your **'mykit.py'** file
+```python
+# this code was copied from the default jem demo.py kit file
+from jem import jemled
+led = jemled.JemLed()
+
+
+def led_red():
+    led.set_color((100, 0, 0))
+
+
+def led_blue():
+    led.set_color((0, 0, 100))
+
+
+def run():
+    print("Demo Kit start, nothing to do except use the mobile App")
+```
+
+5. Your User Interface file **mykit.vue** is important since it's an interface you design to allow users to use the mobile app or web browser to interact with JEM using elements like buttons, sliders and other interactive options
+   + That's right, you can design a controller for your JEM and we will run it for you on our web or mobile app! 
+   + This feature uses the popular vue.js framework which makes creating things like buttons, sliders and other graphics easy
+      + But, you can always use good old html and javascript as well
+   + You can then tie the buttons or other elements you add to execute specific micropython functions on JEM
+   + You can also exploit your mobile app motion sensor to create a remote controller for Kits like RC Cars, drones or just to change the behavior of JEM with the motion of the phone
+```js
+/*
+  This is an example vue file you can use for your 'mykit' kit
+  It includes button to call the functions defined in your 'mykit.py' file
+*/
+<template>
+    <div id="MyKit" :style="{'cursor': 'pointer'}">
+    <p>MyKit</p>
+  
+      <!---- Move Buttons ----->
+      <v-btn depressed v-on:click="led_blue"> LED BLUE </v-btn>
+      <v-btn depressed v-on:click="led_red"> LED RED </v-btn>
+      <v-btn depressed v-on:click="say_hello"> SAY HELLO </v-btn>
+
+    </div>
+  </template>
+  
+  <script>
+  module.exports = {
+    name: 'MyKit',
+    props: ['parent'], // an interface to main kitlab app; provides interfaces to the device and other services
+    components: {
+      // todo
+    },
+    data: () => ({
+      kitReady: false,
+    }),
+  
+    mounted(){
+      this.parent.device.rcService.handleResp = this.kitResponseHandler
+      this.kitReady = true;
+    },
+  
+    methods: {
+      kitResponseHandler(resp){
+         console.log("mykit got something from JEM: " + resp); // we can setup jem to send the UI specific messages over BLE
+      },
+  
+      led_red(){
+        this.parent.device.send("kit._kit.led_blue()\r\n") // send command to execute function in your kit
+      },
+
+      led_blue(){
+        this.parent.device.send("kit._kit.led_red()\r\n") // you will see these commands show up in the 'REPL' tab
+      },
+
+      say_hello(){
+        this.parent.device.send("print('hello from mykit!')\r\n"); // send raw micropython repl command
+      },
+    }
+  }
+  </script>
+```
+
+6. After you have edited your files on the KitLab.io Mobile or Web Editor, flash them to JEM
+7. Reconnect to JEM using the Mobile App
+   + Note: some features such as using phone motion are not available on the Web App
+8. Wait for your JEM to connect and sync and then navigate to the **RC** tab to see that your UI is now available to use
+
+### Some notes on styling your kit vue file
+- Currently kitlab.io uses vue2 framework
+- Custom kit vue files are vue components that are loaded during runtime and currently cannot process raw css styles correctl
+- To style your kit use the [vue2 object style syntax](https://v2.vuejs.org/v2/guide/class-and-style)
+
+
+## Publishing and Sharing your Kit
+This feature of JEM is in it's infancy but will be much more fully featured and user friendly soon!
+
+1. Fork the official github repo: https://github.com/kitlab-io/micropython
+2. Create your own branch off jem2 and name it with your kit name (ex: mykit)
+3. Add your kit code in the jem/kits/ directory (ex: jem/kits/mykit)
+   + For an example see 'jem/kits/demo' directory on the official 'jem2' branch
+   + Make sure to update the 'config.kit' file in 'jem/kits' directory so it points to your kit name
+4. Now open the KitLab.io Web App and nagivate to 'Custom Kit' -> Load
+5. Enter your forked repo info along with the branch you want to use and click 'LOAD FROM GITHUB'
+6. The Web App will load it and make it available in the 'Editor' tab as a project
+7. Connect your JEM to the Web App (over BLE or Serial) and then Flash your project to JEM
+8. You can share your github kit info with others and they can run your Kit code on their JEM as well
+
+## More Info
+- [JEM Specs](/docs/api/jem2_specs.md)
+- [JEM Sensor Examples](/docs/api/examples.md)
+- [Developing Firmware on JEM ESP32](/docs/api/micropython_esp32.md)
+
+
+
+
