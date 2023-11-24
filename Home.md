@@ -64,8 +64,10 @@
 - If you are using a new JEM you should be able to connect via the Mobile or Web app and navigate to the 'RC' tab
 - The 'RC' tab should show a simple UI with some buttons to control the LED
 
-#### If Demo UI not showing up
-- To let the JEM mobile or web app know you want to load the 'simple' kit UI just edit the file in kits/config.kit
+#### If Simple UI not showing up
+- To let the JEM mobile or web app know you want to load the 'simple' kit UI just edit the files
+   + kits/config.kit
+   + kits/kit.py
    + Make sure config.kit looks like this
 ```
   {
@@ -73,6 +75,26 @@
       "name": "simple"
     }
   }
+```
+   + Make sure the kit.py file looks like this
+```python
+# kit.py
+# Each kit must provide kit.py
+# main.py will look from kits/kit.py in order to run kit
+from kits.simple import simple as kit
+import _thread
+
+class Kit:
+    def __init__(self):
+        self._kit = kit
+
+    def start(self):
+        self._kit.running = True
+        _thread.start_new_thread(self._kit.run, ())
+
+    def stop(self):
+        # this should stop the window.run method
+        self._kit.running = False
 ```
 - Feel free to edit the **simple.py** or **simple.vue** files to add new functionality to your JEM simple kit
 
@@ -185,6 +207,26 @@ def run():
     }
   }
   </script>
+```
+6. Make sure your kits/kit.py file looks like this
+```python
+# kit.py
+# Each kit must provide kit.py
+# main.py will look from kits/kit.py in order to run kit
+from kits.mykit import mykit as kit
+import _thread
+
+class Kit:
+    def __init__(self):
+        self._kit = kit
+
+    def start(self):
+        self._kit.running = True
+        _thread.start_new_thread(self._kit.run, ())
+
+    def stop(self):
+        # this should stop the window.run method
+        self._kit.running = False
 ```
 
 6. After you have edited your files on the KitLab.io Mobile or Web Editor, flash them to JEM
