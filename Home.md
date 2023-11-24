@@ -229,10 +229,10 @@ class Kit:
         self._kit.running = False
 ```
 
-6. After you have edited your files on the KitLab.io Mobile or Web Editor, flash them to JEM
-7. Reconnect to JEM using the Mobile App
+7. After you have edited your files on the KitLab.io Mobile or Web Editor, flash them to JEM
+8. Reconnect to JEM using the Mobile App
    + Note: some features such as using phone motion are not available on the Web App
-8. Wait for your JEM to connect and sync and then navigate to the **RC** tab to see that your UI is now available to use
+9. Wait for your JEM to connect and sync and then navigate to the **RC** tab to see that your UI is now available to use
 
 ### Some notes on styling your kit vue file
 - Currently kitlab.io uses vue2 framework
