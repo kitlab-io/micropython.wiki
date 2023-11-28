@@ -254,11 +254,5 @@ This feature of JEM is in it's infancy but will be much more fully featured and 
 7. Connect your JEM to the Web App (over BLE or Serial) and then Flash your project to JEM
 8. You can share your github kit info with others and they can run your Kit code on their JEM as well
 
-## More Info
-- [JEM Specs](/docs/api/jem2_specs.md)
-- [JEM Sensor Examples](/docs/api/examples.md)
-- [Developing Firmware on JEM ESP32](/docs/api/micropython_esp32.md)
-
-
 
 
