@@ -10,6 +10,9 @@
 
 ## Quickstart
 1. Turn on JEM with power switch
+
+![jem-short-480](https://github.com/kitlab-io/micropython/assets/11626839/a77fde03-d1a6-4459-8132-76c675de02d2)
+
 2. Interact with JEM via the [JEM Web App](jem.kitlab.io) or [JEM iOS App](https://apps.apple.com/us/app/jem-companion-by-kitlab/id1640523108)
 3. Connect (may take 5 - 30 secs for App to find JEM)
 4. Try out one of the features using the command line
