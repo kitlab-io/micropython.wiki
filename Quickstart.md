@@ -8,15 +8,11 @@
 - Teachers can get their students up and running in less than 60 seconds with only a phone
 - Cables and Computers are optional!
 
-## Quickstart - Mobile App
-- Example of using the default demo kit that comes with JEM
-- Install the KitLab.io mobile app (iOS only for now)
-- Turn on your JEM by sliding the power switch (blue light should turn ON)
-   + if no blue light then plug in the charger cable
-- Click 'BLE CONNECT' and wait about 10 seconds for the App to Sync with JEM
-- Go to the 'RC' Tab (lower right) and you should see a kit interface with buttons and sliders
-- Play with the JEM using the demo kit interface
-- That's it! Easy right?
+## Quickstart
+1. Turn on JEM with power switch
+2. Interact with JEM via the [JEM Web App](jem.kitlab.io) or [JEM iOS App](https://apps.apple.com/us/app/jem-companion-by-kitlab/id1640523108)
+3. Connect (may take 5 - 30 secs for App to find JEM)
+![connect](https://github.com/kitlab-io/micropython/assets/11626839/e4650e73-5558-4465-b945-338051961d62)
 
 
 ## Quickstart - Web App
