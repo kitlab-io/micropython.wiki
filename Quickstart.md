@@ -263,9 +263,9 @@ class Kit:
 9. Wait for your JEM to connect and sync and then navigate to the **RC** tab to see that your UI is now available to use
 
 ### Styling your kit vue file
-- Currently kitlab.io uses vue2 framework
-- Custom kit vue files are vue components that are loaded during runtime and currently cannot process raw css styles correctl
-- To style your kit use the [vue2 object style syntax](https://v2.vuejs.org/v2/guide/class-and-style)
+- Currently kitlab.io uses [vue2 javascript framework](https://v2.vuejs.org/)
+- **IMPORTANT:** The JEM App currently cannot process raw css styles correctly in the customer kit vue files loaded by users
+- To style your kit use the [vue2 object style syntax](https://v2.vuejs.org/v2/guide/class-and-style) instead
 
 
 ## Sharing your Kit
