@@ -77,7 +77,7 @@ btn = button.Button()
 btn.read() # should return 0 or 1 depending if pressed
 
 ```
-### Edit Example Kit
+## Edit Example Kit
 - Besides the default 'demo' kit, JEM comes with a very bare bones 'simple' kit
 ```text
 # this is what your jem should have in it's kits directory
@@ -128,14 +128,14 @@ class Kit:
 
 ![use-simple-kit](https://github.com/kitlab-io/micropython/assets/11626839/c27722b5-3dd0-44ee-8eed-03e210bfbe06)
 
-## Creating your own Kit
+## Creating a custom Kit
 - KitLab.io allows JEM users to create their own Kits or build / buy Kits built by others.
 - Creating your own Kit with just JEM is easy.
 - The Steps below highlight how to make a Kit just using JEM alone.
 - You can create your own hardware or electronics and connect them to JEM and make that a Kit as well.
 - Examples of Kits include a quadcopter / drone, remote Control car, neopixel LED panel, BLE motion controller ...etc
 
-### Create custom Kit Steps
+## Create custom Kit Steps
 NOTE: This assumes you are using the KitLab.io Web App to edit files on JEM (you can use the Mobile App as well)
 1. Add a folder with your Kit name in your JEM **kits** directory, for example **'mykit'**
    + Add the following files 'mykit.py', 'mykit.vue' and '\_\_init\_\_.py' to your new **'mykit'** directory
