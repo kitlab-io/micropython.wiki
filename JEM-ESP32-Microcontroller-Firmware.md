@@ -2,7 +2,7 @@
 ## General JEM ESP32 MicroPython Tutorial
 - JEM uses the ESP32 Wrover IE
 - There is great documentation [here](https://docs.micropython.org/en/latest/esp32/tutorial/index.html)
-   + Shows you how to control then JEM ESP32 GPIO, PWM, I2C, Flash ..etc (with MicroPython)
+   + Shows you how to control the JEM ESP32 GPIO, PWM, I2C, Flash ..etc (with MicroPython)
 - We highly recommend this tutorial for beginners or advanced users
 
 ## Edit the JEM ESP32 Firmware
