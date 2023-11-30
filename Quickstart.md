@@ -30,21 +30,21 @@ led.off()
 
 ## More Examples
 You can run these examples by:
-- typing directly on the REPL terminal
-- adding code directly to main.py
-- adding code directly to your kit python file (ex: demo.py)
+- Typing directly on the REPL terminal
+- Or by adding code directly to main.py
+- Or by adding code directly to your kit python file (ex: kits/simple/simple.py)
   
+![buzz-repl_new](https://github.com/kitlab-io/micropython/assets/11626839/75552d03-03e7-4b4a-b81a-0471ff63c4e1)
+
+### Try any of the following examples out on your repl
+
 ```python
 ######## jem2 buzzer ####################
 from jembuzzer import *
 buzz = JemBuzzer()
 buzz.start(100) # 100 hz freq
 buzz.stop() # stop making sound
-```
-![buzz-repl_new](https://github.com/kitlab-io/micropython/assets/11626839/75552d03-03e7-4b4a-b81a-0471ff63c4e1)
 
-
-```python
 ######## motion sensors (accelerometer, gyro and magnetometer) ###############
 from jemimu import JemIMU
 imu = JemIMU()
