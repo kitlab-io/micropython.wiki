@@ -88,7 +88,6 @@ def run():
   <v-btn @click="ledOff">LED OFF</v-btn>
   <v-btn @click="ledGreen">LED Green</v-btn>
 
-....
 ```
 
 - Now define the javascript function ```ledGreen()``` you referenced in your new button
