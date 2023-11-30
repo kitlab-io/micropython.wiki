@@ -25,6 +25,7 @@
 ```
 
 - Make sure the kit.py file looks like this
+   + specifically you want this line to be in there: ```from kits.simple import simple as kit```
 ```python
 # kit.py
 # Each kit must provide kit.py
