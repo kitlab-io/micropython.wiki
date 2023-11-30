@@ -264,8 +264,10 @@ class Kit:
 
 ### Styling your kit vue file
 - Currently kitlab.io uses [vue2 javascript framework](https://v2.vuejs.org/)
-- **IMPORTANT:** The JEM App currently cannot process raw css styles correctly in the customer kit vue files loaded by users
-- To style your kit use the [vue2 object style syntax](https://v2.vuejs.org/v2/guide/class-and-style) instead
+- **IMPORTANT:** 
+   + The JEM App currently cannot process raw css styles correctly in your kit vue file
+      + In other words if you add a ```<style> </style>``` section in your vue file it will mostly be ignored
+   + To style your kit use the [vue2 object style syntax](https://v2.vuejs.org/v2/guide/class-and-style) instead
 
 
 ## Sharing your Kit
