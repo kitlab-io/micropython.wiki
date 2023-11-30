@@ -28,7 +28,7 @@ led.set_color((100, 0, 0))
 led.off()
 ```
 
-## More Examples
+## REPL Coding Examples
 You can run these examples by:
 - Typing directly on the REPL terminal
 - Or by adding code directly to main.py
@@ -36,7 +36,7 @@ You can run these examples by:
   
 ![buzz-repl_new](https://github.com/kitlab-io/micropython/assets/11626839/75552d03-03e7-4b4a-b81a-0471ff63c4e1)
 
-### Try any of the following examples out on your repl
+**Try any of the following examples out on your repl**
 
 ```python
 ######## buzzer ####################
