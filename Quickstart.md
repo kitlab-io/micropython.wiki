@@ -13,19 +13,11 @@
 
 ![jem-short-480](https://github.com/kitlab-io/micropython/assets/11626839/a77fde03-d1a6-4459-8132-76c675de02d2)
 
-2. Interact with JEM via the [JEM Web App](jem.kitlab.io) or [JEM iOS App](https://apps.apple.com/us/app/jem-companion-by-kitlab/id1640523108)
-3. Connect (may take 5 - 30 secs for App to find JEM)
+2. Open the [JEM Web App](jem.kitlab.io) or install [JEM iOS App](https://apps.apple.com/us/app/jem-companion-by-kitlab/id1640523108)
+3. Open the Web or Mobile App and Connect (may take 5 - 30 secs for App to find JEM)
 4. Try out one of the features using the command line
 
 ![led-repl](https://github.com/kitlab-io/micropython/assets/11626839/a91bc51c-76dc-4e9f-afee-caa4fa510732)
-
-## Quickstart - Web App
-- Web App: https://jem.kitlab.io/ 
-- Click 'BLE CONNECT' if not connected to charger
-   + (Optional) Use 'SERIAL CONNECT' if JEM is connected to your computer via micro usb
-   + Wait for App to sync with JEM (may take 10 seconds or so)
-- Go to the 'RC' Tab (lower right) and you should see a kit interface with buttons and sliders
-- Play with the JEM using the demo kit interface
 
 ## More Examples
 ### Connect and use REPL
