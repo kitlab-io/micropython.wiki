@@ -91,7 +91,7 @@ def run():
 ....
 ```
 
-- Now define the javascript function 'ledGreen' you referenced in your new button
+- Now define the javascript function ```ledGreen()``` you referenced in your new button
 - Scroll down till you find the existing function ```ledOff()``` in the 'methods' section of your ```<script>``` code in the vue file
 - Now add a your ```greenLed()``` function so that your new code looks like this
 ```js
