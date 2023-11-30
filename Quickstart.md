@@ -20,25 +20,56 @@
 ![led-repl](https://github.com/kitlab-io/micropython/assets/11626839/a91bc51c-76dc-4e9f-afee-caa4fa510732)
 
 ## More Examples
-### Connect and use REPL
-- REPL is the terminal like interface to MicroPython running on JEM
-- You can control JEM directly from the REPL
-- Connect to JEM with the Mobile or Web App 
-- Navigate to the 'REPL' tab below
-- talk to JEM
-```sh
->> print("hello world")
->> from jem_help import jem_help
->> jem_help() # this will print out a list of examples for all jem modules
->> jem_help("jemled") # print out help for jem led module
->> 
->> # play with led
->> from jem import jemled
->> led = jemled.JemLed()
->> led.set_color((100,0,0)) # led should turn red
->> led.off()
-```
+You can run these examples by:
+- typing directly on the REPL terminal
+- adding code directly to main.py
+- adding code directly to your kit python file (ex: demo.py)
+  
+```python
+######## jem2 rgb (multi color) led ####################
+from jemled import JemLed
+led = JemLed()
+red = (0xFF, 0x00, 0x00) # (red, green, blue)
+led.set_color(red) # set color to RED
+led.off() # set led OFF
 
+######## jem2 buzzer ####################
+from jembuzzer import JemBuzzer
+buzz = JemBuzzer()
+buzz.start(100) # 100 hz freq
+buzz.stop() # stop making sound
+
+######## motion sensors (accelerometer, gyro and magnetometer) ###############
+from jemimu import JemIMU
+imu = JemIMU()
+imu.orientation # prints out the euler angles (roll, pitch, yaw)
+
+######## battery monitor ####################
+from jembattery import JemBattery
+batt = JemBattery()
+batt.soc() # battery life remaining 0 - 100%
+
+######### range / distance sensor #################
+from jemrange import JemRange
+range = JemRange()
+range.distance # move your hand up / down over the jem2 sensor window
+
+######### ambient light intensity sensor #########
+from jemlight import JemLight
+light = JemLight()
+light.intensity() # move your hand up / down over the jem2 sensor window
+
+######### pressure, temperature, humidity sensor #########
+from jembarometer import JemBarometer
+bar = JemBarometer()
+bar.read() # outputs temperature, pressure and humidity
+
+######### user button ###########
+from drivers import button
+btn = button.Button()
+btn.read() # should return 0 or 1 depending if pressed
+
+```
 ### Connect and Edit the example simple kit
 - Besides the default 'demo' kit, JEM comes with a very bare bones 'simple' kit
 ```text
