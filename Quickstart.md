@@ -41,7 +41,8 @@ buzz = JemBuzzer()
 buzz.start(100) # 100 hz freq
 buzz.stop() # stop making sound
 ```
-![buzz-repl](https://github.com/kitlab-io/micropython/assets/11626839/44d0e4ae-3fb2-4e7b-8f57-690113b27dad)
+![buzz-repl_new](https://github.com/kitlab-io/micropython/assets/11626839/75552d03-03e7-4b4a-b81a-0471ff63c4e1)
+
 
 ```python
 ######## motion sensors (accelerometer, gyro and magnetometer) ###############
