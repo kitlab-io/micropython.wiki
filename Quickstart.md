@@ -39,11 +39,12 @@ You can run these examples by:
 ### Try any of the following examples out on your repl
 
 ```python
-######## jem2 buzzer ####################
+######## buzzer ####################
 from jembuzzer import *
 buzz = JemBuzzer()
 buzz.start(100) # 100 hz freq
 buzz.stop() # stop making sound
+# try other frequencies, like 50, 100, 200, 500, 1000 ...etc
 
 ######## motion sensors (accelerometer, gyro and magnetometer) ###############
 from jemimu import JemIMU
