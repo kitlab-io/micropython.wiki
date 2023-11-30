@@ -133,7 +133,7 @@ class Kit:
 - You can create your own hardware or electronics and connect them to JEM and make that a Kit as well.
 - Examples of Kits include a quadcopter / drone, remote Control car, neopixel LED panel, BLE motion controller ...etc
 
-## Create custom Kit Steps
+### Steps
 NOTE: This assumes you are using the KitLab.io Web App to edit files on JEM (you can use the Mobile App as well)
 1. Add a folder with your Kit name in your JEM **kits** directory, for example **'mykit'**
    + Add the following files 'mykit.py', 'mykit.vue' and '\_\_init\_\_.py' to your new **'mykit'** directory
