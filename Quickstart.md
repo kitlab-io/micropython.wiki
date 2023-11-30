@@ -19,6 +19,15 @@
 
 ![led-repl](https://github.com/kitlab-io/micropython/assets/11626839/a91bc51c-76dc-4e9f-afee-caa4fa510732)
 
+5. Here is the example from the gif
+```python
+########### LED EXAMPLE ####################
+from jemled import JemLed
+led = JemLed()
+led.set_color((100, 0, 0)) 
+led.off()
+```
+
 ## More Examples
 You can run these examples by:
 - typing directly on the REPL terminal
@@ -26,19 +35,15 @@ You can run these examples by:
 - adding code directly to your kit python file (ex: demo.py)
   
 ```python
-######## jem2 rgb (multi color) led ####################
-from jemled import JemLed
-led = JemLed()
-red = (0xFF, 0x00, 0x00) # (red, green, blue)
-led.set_color(red) # set color to RED
-led.off() # set led OFF
-
 ######## jem2 buzzer ####################
 from jembuzzer import JemBuzzer
 buzz = JemBuzzer()
 buzz.start(100) # 100 hz freq
 buzz.stop() # stop making sound
+```
+![buzz-repl](https://github.com/kitlab-io/micropython/assets/11626839/44d0e4ae-3fb2-4e7b-8f57-690113b27dad)
 
+```python
 ######## motion sensors (accelerometer, gyro and magnetometer) ###############
 from jemimu import JemIMU
 imu = JemIMU()
