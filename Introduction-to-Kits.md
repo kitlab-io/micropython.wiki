@@ -75,7 +75,7 @@ def run():
    + This is the kit UI file that shows up in the 'RC' tab on the JEM Web or Mobile App
 - Find the vue code ```<v-btn @click="ledOff">LED OFF</v-btn>``` 
 - Add your new button: ```<v-btn @click="ledGreen">LED GREEN</v-btn>```
-- Now your vue file should look like this (only show the buttons section of the vue file):
+- Now your vue file should look like this (only showing the buttons section of the vue file):
 ```js
 <template>
 
