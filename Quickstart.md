@@ -1,5 +1,3 @@
-# Welcome to the Kitlab.io JEM micropython wiki!
-
 ## What is JEM?
 - Pocket STEM IoT device that runs MicroPython
 - Allows students and STEM enthusiasts to create their own STEM toys or experiments
