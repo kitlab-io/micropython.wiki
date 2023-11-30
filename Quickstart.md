@@ -264,7 +264,7 @@ class Kit:
    + Note: some features such as using phone motion are not available on the Web App
 9. Wait for your JEM to connect and sync and then navigate to the **RC** tab to see that your UI is now available to use
 
-### Notes on styling your kit vue file
+### Styling your kit vue file
 - Currently kitlab.io uses vue2 framework
 - Custom kit vue files are vue components that are loaded during runtime and currently cannot process raw css styles correctl
 - To style your kit use the [vue2 object style syntax](https://v2.vuejs.org/v2/guide/class-and-style)
