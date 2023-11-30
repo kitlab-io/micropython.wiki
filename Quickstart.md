@@ -89,19 +89,12 @@ btn.read() # should return 0 or 1 depending if pressed
       simple.vue
    config.kit
 ```
-- The simple kit is just a demo showing how to use the LED and Range sensor on JEM
-- But it's also an example of how you can make a kit without any extra hardware (just JEM!)
-- If you are using a new JEM you should be able to connect via the Mobile or Web app and navigate to the 'RC' tab
-- The 'RC' tab should show a simple UI with some buttons to control the LED
 
-![use-simple-kit](https://github.com/kitlab-io/micropython/assets/11626839/c27722b5-3dd0-44ee-8eed-03e210bfbe06)
-
-
-#### If Simple UI not showing up
-- To let the JEM mobile or web app know you want to load the 'simple' kit UI just edit the files
+- To let the JEM mobile or web app know you want to load the 'simple' kit UI just edit the following files
    + kits/config.kit
    + kits/kit.py
-   + Make sure config.kit looks like this
+
+- Make sure config.kit looks like this
 ```
   {
     "kit": {
@@ -109,7 +102,8 @@ btn.read() # should return 0 or 1 depending if pressed
     }
   }
 ```
-   + Make sure the kit.py file looks like this
+
+- Make sure the kit.py file looks like this
 ```python
 # kit.py
 # Each kit must provide kit.py
@@ -130,6 +124,9 @@ class Kit:
         self._kit.running = False
 ```
 - Feel free to edit the **simple.py** or **simple.vue** files to add new functionality to your JEM simple kit
+- Now try out the kit UI by navigation to the 'RC' tab on the Web or Mobile JEM App
+
+![use-simple-kit](https://github.com/kitlab-io/micropython/assets/11626839/c27722b5-3dd0-44ee-8eed-03e210bfbe06)
 
 ## Creating your own Kit
 - KitLab.io allows JEM users to create their own Kits or build / buy Kits built by others.
