@@ -1,4 +1,4 @@
-## Edit the simple kit
+## Explore the default simple kit
 - JEM comes with a very bare bones 'simple' kit
 ```text
 # this is what your jem should have in it's kits directory
@@ -48,3 +48,5 @@ class Kit:
 - Now try out the kit UI by navigation to the 'RC' tab on the Web or Mobile JEM App
 
 ![use-simple-kit](https://github.com/kitlab-io/micropython/assets/11626839/c27722b5-3dd0-44ee-8eed-03e210bfbe06)
+
+## Edit the kit
