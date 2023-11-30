@@ -1,4 +1,4 @@
-## Edit the example kit
+## Edit the simple kit
 - JEM comes with a very bare bones 'simple' kit
 ```text
 # this is what your jem should have in it's kits directory
