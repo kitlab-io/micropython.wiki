@@ -12,6 +12,12 @@ red = (0xFF, 0x00, 0x00) # (red, green, blue)
 led.set_color(red) # set color to RED
 led.off() # set led OFF
 
+######## jem2 buzzer ####################
+from jembuzzer import JemBuzzer
+buzz = JemBuzzer()
+buzz.start(100) # 100 hz freq
+buzz.stop() # stop making sound
+
 ######## motion sensors (accelerometer, gyro and magnetometer) ###############
 from jemimu import JemIMU
 imu = JemIMU()
