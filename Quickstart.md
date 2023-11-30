@@ -77,7 +77,7 @@ btn = button.Button()
 btn.read() # should return 0 or 1 depending if pressed
 
 ```
-### Connect and Edit the example simple kit
+### Edit Example Kit
 - Besides the default 'demo' kit, JEM comes with a very bare bones 'simple' kit
 ```text
 # this is what your jem should have in it's kits directory
