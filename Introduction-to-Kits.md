@@ -45,9 +45,16 @@ class Kit:
         # this should stop the window.run method
         self._kit.running = False
 ```
-- Feel free to edit the **simple.py** or **simple.vue** files to add new functionality to your JEM simple kit
 - Now try out the kit UI by navigation to the 'RC' tab on the Web or Mobile JEM App
 
 ![use-simple-kit](https://github.com/kitlab-io/micropython/assets/11626839/c27722b5-3dd0-44ee-8eed-03e210bfbe06)
 
 ## Edit the kit
+### Add more python code
+- Open the kits/simple/simple.py file
+- Add a function to turn the Led Green
+
+### Add a button
+- Open the kits/simple/simple.vue file 
+   + This is the kit UI file that shows up in the 'RC' tab on the JEM Web or Mobile App
+- Add a button to call the Led Green function you added in simple.py (see previous section)
