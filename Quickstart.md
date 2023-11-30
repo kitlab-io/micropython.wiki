@@ -36,7 +36,7 @@ You can run these examples by:
   
 ```python
 ######## jem2 buzzer ####################
-from jembuzzer import JemBuzzer
+from jembuzzer import *
 buzz = JemBuzzer()
 buzz.start(100) # 100 hz freq
 buzz.stop() # stop making sound
