@@ -11,11 +11,11 @@
    config.kit
 ```
 
-- To let the JEM mobile or web app know you want to load the 'simple' kit UI just edit the following files
+- To let the JEM device and the mobile / web app know you want to load the 'simple' kit UI just edit the following files
    + kits/config.kit
    + kits/kit.py
 
-- Make sure config.kit looks like this
+- Make sure config.kit looks like this (this will let the App know while UI to load in the 'RC' tab)
 ```
   {
     "kit": {
@@ -26,6 +26,7 @@
 
 - Make sure the kit.py file looks like this
    + make sure this is included: ```from kits.simple import simple as kit```
+   + This will let JEM know which kit to load when it starts up
 ```python
 # kit.py
 # Each kit must provide kit.py
@@ -205,7 +206,7 @@ module.exports = {
 ```
 
 ### Flash Code to JEM
-- After editing the simple.py and simple.vue file update JEM with this new code
+- After editing the simple.py and simple.vue files update JEM with this new code by clicking the FLASH button
 - Open the File Explorer to the left and scroll down to the bottom and click the 'FLASH' button
 - After Flashing is complete, wait about 10 seconds and navigate to the 'RC' tab to see the changes you made visible
 
