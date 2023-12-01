@@ -206,8 +206,8 @@ module.exports = {
 ```
 
 ### Flash Code to JEM
-- After editing the simple.py and simple.vue files update JEM with this new code by clicking the FLASH button
-- Open the File Explorer to the left and scroll down to the bottom and click the 'FLASH' button
+- After editing the simple.py and simple.vue files update JEM with this new code by clicking the 'FLASH TO JEM' button
+- Open the File Explorer to the left and scroll down to the bottom and click the 'FLASH TO JEM' button
 - After Flashing is complete, wait about 10 seconds and navigate to the 'RC' tab to see the changes you made visible
 
 ![flash-code](https://github.com/kitlab-io/micropython/assets/11626839/75477b0a-b8e0-4827-8112-6c8656581a1a)
