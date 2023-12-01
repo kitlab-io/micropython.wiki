@@ -50,6 +50,7 @@ class Kit:
 ![use-simple-kit](https://github.com/kitlab-io/micropython/assets/11626839/c27722b5-3dd0-44ee-8eed-03e210bfbe06)
 
 ## Edit the kit
+
 ### Add a function to the python kit file
 - Open the ```kits/simple/simple.py``` file
 - Add a function named ```led_green``` to turn the Led Green 
@@ -64,11 +65,13 @@ range = jemrange.JemRange()
 def led_green():
     led.set_color( (0, 100, 0) ) # red = 0, green = 100, blue = 0
 
-
 running = True
 def run():
     print("simple kit started")
 ```
+
+![python-file-edit](https://github.com/kitlab-io/micropython/assets/11626839/e7a3952b-bf63-47e1-be0f-72f85500a797)
+
 
 ### Call that function from the kit UI file 
 - Open the ```kits/simple/simple.vue``` file 
@@ -105,6 +108,9 @@ def run():
       this.sendCommand("kit._kit.led_green()")
     },
 ```
+
+![vue-file-edit](https://github.com/kitlab-io/micropython/assets/11626839/d8a7b785-7d12-4991-8a9a-1034aa40d027)
+
 
 - Great, assuming you did all that, your new simple.vue file should look like this
 ```js
@@ -197,3 +203,6 @@ module.exports = {
 </script>
 
 ```
+
+![flash-code](https://github.com/kitlab-io/micropython/assets/11626839/75477b0a-b8e0-4827-8112-6c8656581a1a)
+
