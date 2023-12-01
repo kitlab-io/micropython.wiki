@@ -212,3 +212,12 @@ module.exports = {
 
 ![flash-code](https://github.com/kitlab-io/micropython/assets/11626839/75477b0a-b8e0-4827-8112-6c8656581a1a)
 
+### Styling your kit vue file
+- Currently kitlab.io uses [vue2 javascript framework](https://v2.vuejs.org/)
+- **IMPORTANT:** 
+   + The JEM App currently cannot process raw css styles correctly in your kit vue file
+      + In other words if you add a ```<style> </style>``` section in your vue file it will mostly be ignored
+   + To style your kit use the [vue2 object style syntax](https://v2.vuejs.org/v2/guide/class-and-style) instead
+
+
+
