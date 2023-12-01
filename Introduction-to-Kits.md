@@ -51,7 +51,7 @@ class Kit:
 
 ## Edit the kit
 
-### Add a function to the python kit file
+### Update the kit python file
 - Open the ```kits/simple/simple.py``` file
 - Add a function named ```led_green``` to turn the Led Green 
 
@@ -73,7 +73,7 @@ def run():
 ![python-file-edit](https://github.com/kitlab-io/micropython/assets/11626839/e7a3952b-bf63-47e1-be0f-72f85500a797)
 
 
-### Call that function from the kit UI file 
+### Update the kit UI file 
 - Open the ```kits/simple/simple.vue``` file 
    + This is the kit UI file that shows up in the 'RC' tab on the JEM Web or Mobile App
 - Find the vue code ```<v-btn @click="ledOff">LED OFF</v-btn>``` 
