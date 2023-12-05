@@ -40,6 +40,13 @@
 
 ### 7.2 Update the Kit Python File
 
+## 8. Miscellaneous Vue Examples
+
+### 8.1 Conditional Rendering
+
+### 8.2 List Rendering
+
+### 8.3 Add a Form
 
 
 
