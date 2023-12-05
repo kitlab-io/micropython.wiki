@@ -11,7 +11,7 @@
 
 ![jem-short-480](https://github.com/kitlab-io/micropython/assets/11626839/a77fde03-d1a6-4459-8132-76c675de02d2)
 
-2. Open the [JEM Web App](jem.kitlab.io) or install [JEM iOS App](https://apps.apple.com/us/app/jem-companion-by-kitlab/id1640523108)
+2. Open the [JEM Web App](jem.kitlab.io) or install [JEM iOS App](https://apps.apple.com/us/app/jem-by-kitlab/id1640523108)
 3. Open the Web or Mobile App and Connect (may take 5 - 30 secs for App to find JEM)
 4. Try out one of the features using the command line
 
