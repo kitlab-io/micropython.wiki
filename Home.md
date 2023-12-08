@@ -1,4 +1,4 @@
-## What is JEM?
+## 1. What is JEM?
 - Pocket STEM IoT device that runs MicroPython
 - Allows students and STEM enthusiasts to create their own STEM toys or experiments
 - Users can create there own "kits" and user interface that runs on our KitLab mobile app or web app
@@ -6,7 +6,7 @@
 - Teachers can get their students up and running in less than 60 seconds with only a phone
 - Cables and Computers are optional!
 
-## Quickstart
+## 2. Quickstart
 1. Turn on JEM with power switch
 
 ![jem-short-480](https://github.com/kitlab-io/micropython/assets/11626839/a77fde03-d1a6-4459-8132-76c675de02d2)
@@ -26,7 +26,7 @@ led.set_color((100, 0, 0))
 led.off()
 ```
 
-## REPL Coding Examples
+## 3. REPL Coding Examples
 You can run these examples by:
 - Typing directly on the REPL terminal
 - Or by adding code directly to main.py
@@ -76,3 +76,19 @@ btn.read() # should return 0 or 1 depending if pressed
 
 ```
 
+## 4. ESP32 MicroPython Examples
+- You will most likely want to control the low level peripherals of the JEM ESP32 MCU
+   + For example: gpio, i2c, pwm, timer, and adc ... etc
+- This [tutorial from ESP32](https://docs.micropython.org/en/latest/esp32/tutorial/intro.html) provides a great example
+- Let's try the [GPIO example](https://docs.micropython.org/en/latest/esp32/quickref.html#pins-and-gpio)
+- Optional: 
+   + Get a simple LED like [this](https://www.sparkfun.com/products/10632)
+   + Connect the long LED lead to JEM IO4 (see pinout: https://github.com/kitlab-io/micropython/wiki/7.-JEM-Hardware-Specs#view-2)
+   + Connect the short LED lead to a JEM GND Pin
+- Connect to JEM on the Web App or you local terminal and type
+```sh
+>>> from machine import Pin
+>>> p4 = Pin(4, Pin.OUT)
+>>> p4.on() # LED should turn ON!
+>>> p4.off() # LED should turn OFF
+```
