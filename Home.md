@@ -6,6 +6,9 @@
 - Teachers can get their students up and running in less than 60 seconds with only a phone
 - Cables and Computers are optional!
 
+![enclosure-rotate](https://github.com/kitlab-io/micropython/assets/11626839/d51bf8fa-0f9d-4585-b5df-882a6195497e)
+
+
 ## 2. Quickstart
 1. Turn on JEM with power switch
 
