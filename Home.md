@@ -8,6 +8,7 @@
 
 ![enclosure-rotate](https://github.com/kitlab-io/micropython/assets/11626839/d51bf8fa-0f9d-4585-b5df-882a6195497e)
 
+![ecosystem](https://docs.google.com/drawings/d/e/2PACX-1vTJWYBf_EjewxG4mr6oYMkv_l4EAJHhQUFD7Jm3hxTgOXxt77tHGLz-2n6ojCapAXhnIb4CiIjUqN79/pub?w=960&h=720)
 
 ## 2. Quickstart
 1. Turn on JEM with power switch
